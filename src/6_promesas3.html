@@ -1,29 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Promesas 3 - Calcular Envío</title>
+  <link rel="stylesheet" href="../css/estilos.css">
 </head>
-
 <body>
-    <nav>
-        <a href="../index.html">Regresar Inicio</a>
-    </nav>
-    <section>
-        <h2>Ejercicio extra: Envío con función flecha y promesa</h2>
-        <select id="ciudad">
-            <option value="">-- Elige una ciudad --</option>
-            <option value="medellin">Medellín</option>
-            <option value="bogota">Bogotá</option>
-            <option value="cali">Cali</option>
-            <option value="otra">Otra ciudad</option>
-        </select>
-        <button type="button" id="btnConfirmar">Confirmar envío</button>
-        <p id="estadoPedido"></p>
-    </section>
-    <script src="/js/6_promesas3.js"></script>
-</body>
+  <h2>Calcular Tarifa de Envío</h2>
 
+  <div class="contenedor">
+    <label for="ciudad">Selecciona la ciudad de destino:</label>
+    <select id="ciudad">
+      <option value="">-- Elige una ciudad --</option>
+      <option value="medellin">Medellín ($8.000)</option>
+      <option value="bogota">Bogotá ($14.000)</option>
+      <option value="cali">Cali ($15.000)</option>
+      <option value="otra">Otra ciudad (Sin cobertura)</option>
+    </select>
+
+    <button type="button" id="btnConfirmar">Confirmar Envío</button>
+
+    <p id="estadoPedido"></p>
+  </div>
+
+  <nav>
+    <a href="../index.html">⬅ Volver al menú principal</a>
+  </nav>
+
+  <script src="../js/6_promesas3.js"></script>
+</body>
 </html>
